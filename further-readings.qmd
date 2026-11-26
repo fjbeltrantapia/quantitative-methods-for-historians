@@ -31,11 +31,13 @@ https://mkirschenbaum.wordpress.com/wp-content/uploads/2011/03/ade-final.pdf
 
 ---
 
-See also the following blogposts discussing the pros and cons of using AI in history, especially for historians engaging with digital methods, a subject that is continuously evolving:
+See also the following recent blogposts discussing the pros and cons of using AI in history, especially for historians engaging with digital methods, a subject that is continuously evolving:
 
 - Humphries, Mark: [Is this the last generation of historians?](https://generativehistory.substack.com/p/is-this-the-last-generation-of-historians) (Feb 7, 2025).
 
 - Humphries, Mark: [Steering a middle course on AI in the history classroom](https://generativehistory.substack.com/p/steering-a-middle-course-on-ai-in) (June 13, 2025).
+
+- Poy, Lucas: [Historians: We are having the wrong conversation about AI](https://lucaspoy.substack.com/p/historians-we-are-having-the-wrong) (July 3, 2025).
 
 - Cohen, Dan: [The Writing Is on the Wall for Handwriting Recognition](https://newsletter.dancohen.org/archive/the-writing-is-on-the-wall-for-handwriting-recognition) (Nov 25, 2025)
 
@@ -45,6 +47,16 @@ See also the following blogposts discussing the pros and cons of using AI in his
 
 - Blevins, Cameron: [Bottlenecks, side quests and the calculus of historical research](https://cblevins.github.io/posts/bottleneck-side-quests/) (March 27, 2026).
 
-- Humphries, Mark: [The agents and waking up](https://generativehistory.substack.com/p/the-agents-are-waking-up) (April 17, 2026).
+- Humphries, Mark: [The agents are waking up](https://generativehistory.substack.com/p/the-agents-are-waking-up) (April 17, 2026).
 
 - Regan, Amanda: [Teaching computational history in the age of AI](https://amanda-regan.com/posts/teaching-computational-history-age-of-ai/) (August 5, 2026).
+
+- Hitchcock, Dave: [History is a human craft](https://blog.royalhistsoc.org/2026/09/24/history-is-a-human-craft/) (September 24, 2026).
+
+- Waddington, Lorna: [The presence of absence: What historians see in Gen-AI that others miss](https://blog.royalhistsoc.org/2026/11/16/the-presence-of-absence-what-historians-see-in-gen-ai-that-others-miss/) (November 16, 2026).
+
+- Poy, Lucas: [Agency and taste: Reading Yaniv Fox on AI and historical practice](https://lucaspoy.substack.com/p/agency-and-taste-reading-yaniv-fox) (November 19, 2026).
+
+- Humphries, Mark: [GPT 6.2 Astra solves a historical mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) (November 24, 2026).
+
+
