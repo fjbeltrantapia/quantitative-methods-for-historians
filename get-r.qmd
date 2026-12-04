@@ -12,6 +12,8 @@ Implementing quantitative or computational analyses to historical (or any other)
 
 We will be therefore download and install both software (**R** and **RStudio**) in your computer. Here are the links to download them: [R](https://cloud.r-project.org) and [RStudio IDE](https://posit.co/download/rstudio-desktop) to access them. The version you install depends on whether you are using Windows or Mac.
 
+The following helps you getting familiar with these tools. It is very important that you are able to replicate what is shown below in your own computer. Please contact us if you have questions or get stuck, so we don't need to devote time to this in the first session.
+
 ## R interface
 
 @fig-r-interface below illustrates what **RStudio** looks like. As well as the different menus at the top, the interface is divided in four panels. We will use the upper-left panel to write the code that instructs R to perform the analyses. You therefore need to open a new `R Script` (from the menu or clicking the icon). While it is also possible to directly type the commands in the console, using a **script** allows easily saving and replicating our work later on. While most of the results will show up in the **console** in the lower-left panel, the tab **plots** in the lower-right panel reproduces the visualisations we implement (by contrast, the tab **files** shows the structure of the directory where we are working on). Lastly, the **environmment**, located in the upper-left panel displays the objects that we load into the system.   

@@ -27,7 +27,7 @@ Household register card (Spanish population census) and percentage of the male p
 :::
 
 
-This MA/PhD course, offered by the [Faculty of Humanities](https://www.ntnu.edu/hf) at the [Norwegian University of Science and Technology](https://www.ntnu.edu), provides a practical introduction on how historians can use computational tools to learn about the past.
+This MA/PhD course, offered by the [Faculty of Humanities](https://www.ntnu.edu/hf) at the [Norwegian University of Science and Technology](https://www.ntnu.edu), provides a practical introduction on how historians can use computational tools to learn about the past. While NTNU students should enroll via [StudentWeb](https://i.ntnu.no/wiki/-/wiki/English/Student+Web), candidates from other universities should apply [here](https://www.ntnu.edu/studies/researchcourses).
 
 ## Description
 
